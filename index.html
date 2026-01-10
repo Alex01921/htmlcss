@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QANTAS Airline</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body>
+    <div class="topbar">
+        <header>
+            <!-- logo designed in Canva -->
+            <div class="qantaslogo">
+                <a href="index.html"><img src="qantas2.png" alt="Qantas Airlines Logo"></a>
+            </div>
+            <!-- images downloaded from google -->
+            <div class="extra">
+                <!-- login icon from: https://www.flaticon.com/free-icons/login -->
+                <img src="login.png" alt="loging icon">
+                <!-- cart icon from: https://pngimg.com/image/28816  -->
+                <img src="cart.png" alt="booked ticket">
+                <!-- flag from: canva  -->
+                <img src="aus.png" alt="flag">
+            </div>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="destination.html">Destination</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="specialoffer.html">Special Offers</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+    <section class="homeall">
+        <section class="welcome">
+            <h1>Hi there, plan your journey with ease <span style="color:green;">- Flights, hotels, and beyond!</span>
+            </h1>
+        </section>
+
+        <section class="bookingcontainer">
+            <div class="bookingtab">
+                <div class="tab">Flights</div>
+                <div class="tab">Hotels</div>
+                <div class="tab">Sight Seeing</div>
+            </div>
+            <div class="triptype">
+                <label><input type="radio" name="trip" checked> One Way</label>
+                <label><input type="radio" name="trip"> Round Trip</label>
+                <label><input type="radio" name="trip"> Multi City</label>
+            </div>
+            <div class="bookingfields">
+                <div class="field">
+                    <span>From</span>
+                    <select>
+                        <option selected disabled>Select departure</option>
+                        <option>Perth (PER)</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <span>To</span>
+                    <select>
+                        <option selected disabled>Select destination</option>
+                        <option>Sydney (SYD)</option>
+                        <option>Kuala Lumpur (KUL)</option>
+                        <option>Seoul (ICN)</option>
+                        <option>Melbourne (MEL)</option>
+                    </select>
+                </div>
+
+
+                <a href="booking.html" class="searchbtn">Book Flight</a>
+            </div>
+
+            <div class="offers">
+                <span>Students Offer</span>
+                <span>Family & Friends</span>
+                <span>Special Deals</span>
+            </div>
+        </section>
+
+        <section class="bottomtext">
+            <div class="text">
+                <h2>Embark on a journey of inspiration with Qantas</h2>
+                <p>Where discovery meets the sky.</p>
+            </div>
+
+            <div class="bimage">
+                <img src="aus.png" alt="Qantas Destination">
+            </div>
+        </section>
+
+        <section class="bottomtext1">
+            <!-- Image from Canva -->
+            <div class="bbimage">
+                <img src="air.png" alt="Australia with Qantas">
+            </div>
+
+            <div class="bbtext">
+                <h2>Australia Starts with Qantas</h2>
+                <p>
+                    With iconic urban landscapes to the stunning natural marvels, Qantas can make it easy to get to the
+                    core
+                    of Australia in comfort, safety and high-end service provision. Trust at the beginning and the
+                    experience of the lifetime at the end are the things that every trip is based on.
+                </p>
+            </div>
+        </section>
+    </section>
+    <footer>
+        <div class="contacticon">
+            <div class="iconbox">
+                <div class="icon">📍</div>
+                <p>
+                    19 East 21th Street,<br>
+                    PERTH, PER 540064
+                </p>
+            </div>
+
+            <div class="iconbox">
+                <div class="icon">📞</div>
+                <p>+1 235 2355 98</p>
+            </div>
+
+            <div class="iconbox">
+                <div class="icon">✉️</div>
+                <p>contact@qantas.com</p>
+            </div>
+
+            <div class="iconbox">
+                <div class="icon">🌐</div>
+                <p>www.qantas.com</p>
+            </div>
+        </div>
+        <p>© 2026 QANTAS Airline. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
