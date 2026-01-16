@@ -5,13 +5,11 @@ body {
 
 /* about.html */
 .topbar {
+    /* top bar will be visible when we are scrolling also */
     position: sticky;
     top: 0;
     z-index: 1000;
     background: white;
-}
-
-.topbar {
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
 }
 
@@ -23,18 +21,18 @@ header {
     justify-content: space-between;
     padding: 15px 40px;
     background-color: #ffffff;
-    border-bottom: 1px solid #ddd;
+    border-bottom: 1px solid #d6d3d3;
     display: flex;
 }
 
+/* CSS for airline logo */
 .qantaslogo img {
     display: flex;
     width: 20%;
-    /* float: top; */
     cursor: pointer;
-
 }
 
+/* for login, cart, aus icon */
 .extra img {
     display: flex;
     width: auto;
@@ -51,6 +49,7 @@ header {
     transition: background-color 0.3s ease;
 }
 
+/* Navigation Menu */
 nav ul {
     list-style: none;
     background-color: white;
@@ -67,10 +66,6 @@ nav ul li a {
     display: block;
     text-decoration: none;
     font-family: 'Poppins', sans-serif;
-}
-
-nav ul {
-    display: flex;
 }
 
 nav ul li a:hover {
@@ -189,7 +184,7 @@ nav ul li a:hover {
     background: #dc0d14;
 }
 
-/* Bookingsuccess.html */
+/* Booking.html */
 .msuccess {
     background-color: #f5f5f5;
     text-align: left;
@@ -217,6 +212,7 @@ nav ul li a:hover {
 
 }
 
+/* Index.html */
 .offers {
     margin-top: 20px;
     display: flex;
@@ -233,7 +229,7 @@ nav ul li a:hover {
 }
 
 .bottomtext {
-    max-width: 1200px;
+    max-width: 1000px;
     margin: 60px auto;
     padding: 20px;
     display: flex;
@@ -270,7 +266,7 @@ nav ul li a:hover {
 }
 
 .bottomtext1 {
-    max-width: 1200px;
+    max-width: 1000px;
     margin: 60px auto;
     padding: 20px;
     display: flex;
